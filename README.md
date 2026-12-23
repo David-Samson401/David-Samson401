@@ -18,9 +18,9 @@ I'm a frontend developer in Nairobi. I build web apps and 3D sites with React, N
 
 ## Now
 
-- Frontend intern at V-Squared Networks, working on a CRM for internet providers
+- Fullstack engineer (frontend focused) at Nautix AI, including work with our partner V-Squared Networks
   
 
 ## Get in touch
 
-I'm open to full time, contract and freelance work. Email me at [divokorino284@gmail.com](mailto:divokorino284@gmail.com).
+I'm open for collaboration and work. Email me at [divokorino284@gmail.com](mailto:divokorino284@gmail.com).
