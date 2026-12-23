@@ -1,62 +1,26 @@
-# 👋 Hi, I'm David Ogik
+# Hi, I'm David Ogik
 
-**Frontend Developer** based in Nairobi, Kenya | Turning ideas into code, one project at a time.
+I'm a frontend developer in Nairobi. I build web apps and 3D sites with React, Next.js and TypeScript.
 
----
+**[See my portfolio](https://david-ogik-portfolio.vercel.app/)** or [connect on LinkedIn](https://www.linkedin.com/in/david-ogik-dev/)
 
-## 🚀 Tech Stack
+<a href="https://sixfold-burger.vercel.app/"><img src="https://raw.githubusercontent.com/David-Samson401/sixfold-burger/main/public/share.jpg" alt="Sixfold, a burger site with a 3D burger that comes apart as you scroll" width="720"></a>
 
-| Area | Technologies |
-|------|--------------|
-| **Frontend** | React, Next.js, TypeScript, Tailwind CSS, JavaScript (ES6+) |
-| **Backend** | Node.js, Express (learning), Supabase | Java | SpringBoot
-| **State** | Zustand, Redux Toolkit, Redux-Saga, React Context |
-| **Tools** | Git, GitHub, Vercel, pnpm, VS Code, DeepSeek API |
+## Projects
 
----
+**[Sixfold](https://sixfold-burger.vercel.app/)** is a concept restaurant whose 3D burger comes apart as you scroll. React, Three.js, GSAP and Blender. [Code](https://github.com/David-Samson401/sixfold-burger)
 
-## 🏗️ What I'm Building
+**[NyumbaFind](https://nyumba-find.vercel.app)** helps people in Kenya find a rental and message the landlord directly, without a broker. Next.js, TypeScript, Supabase and Leaflet. [Code](https://github.com/David-Samson401/nyumba-find)
 
-### 🏠 NyumbaFind
-> Property listing platform for Nairobi – landlords post vacancies, tenants find homes.
-> 
-> **Stack**: Next.js 16 · TypeScript · Tailwind · Supabase · DeepSeek API
-> 
-> [Live Demo](https://nyumba-find.vercel.app) | [Repository](https://github.com/David-Samson401/nyumba-find)
+**[Aurelia Farms](https://aurelia-farms.vercel.app)** is a landing page for a heritage poultry farm, with a hero you can switch between three kinds of light. Next.js, Tailwind CSS and Framer Motion. [Code](https://github.com/David-Samson401/aurelia-farms)
 
----
+**[DevEvents](https://next-crash-project-m6f5.vercel.app/)** is a full-stack site for finding, publishing and booking developer events. Next.js, MongoDB and Cloudinary. [Code](https://github.com/David-Samson401/DevEvents)
 
-## 📌 Featured Projects
+## Now
 
-| Project | Description | Tech |
-|---------|-------------|------|
-| **Flight Search Engine** | Real-time flight trends with Amadeus API | React, TypeScript, OAuth2 |
-| **DevEvents Platform** | Full-stack event platform | Next.js, MongoDB, Tailwind |
-| **Amazon Clone** | E-commerce simulation | Vanilla JS, Local Storage |
+- Frontend intern at V-Squared Networks, working on a CRM for internet providers
+- Learning Node.js, Express and Spring Boot
 
-> 📂 More on my [repositories page](https://github.com/David-Samson401?tab=repositories)
+## Get in touch
 
----
-
-## 💼 Current Status
-
-- Frontend Intern @ V‑Squared Networks (ISP CRM – Next.js + Zustand + Tailwind)
-- Building NyumbaFind (open for collaboration)
-- Learning: Node.js, Express, Redux-Saga
-
----
-
-## 📫 Connect with Me
-
-- **Portfolio**: [david-ogik-portfolio.vercel.app](https://david-ogik-portfolio.vercel.app)
-- **LinkedIn**: [linkedin.com/in/david-ogik-dev](https://linkedin.com/in/david-ogik-dev)
-- **Email**: divokorino284@gmail.com
-
----
-
-## 📊 GitHub Stats
-
-![David's GitHub stats](https://github-readme-stats.vercel.app/api?username=David-Samson401&show_icons=true&theme=dark&hide=issues,contribs)
----
-
-*“Code. Coffee. Kenyan property tech.”* ☕🇰🇪
+I'm open to full time, contract and freelance work. Email me at [divokorino284@gmail.com](mailto:divokorino284@gmail.com).
