@@ -19,7 +19,7 @@ I'm a frontend developer in Nairobi. I build web apps and 3D sites with React, N
 ## Now
 
 - Frontend intern at V-Squared Networks, working on a CRM for internet providers
-- Learning Node.js, Express and Spring Boot
+  
 
 ## Get in touch
 
